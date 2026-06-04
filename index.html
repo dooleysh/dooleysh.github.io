@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shane Dooley — quantum many-body physics at the Dublin Institute for Advanced Studies.">
+  <title>Shane Dooley — Quantum Physics</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-wrap">
+    <a href="index.html" class="nav-logo">&#9001; Shane Dooley &#9002;</a>
+    <button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="group.html">Group</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="join.html">Join Our Group</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <div class="home-intro">
+    <img src="images/shane.png" alt="Shane Dooley" class="ph-photo">
+ 
+    <div>
+      <h1 class="intro-name">Shane Dooley</h1>
+      <p class="intro-pos">
+        <!-- Replace with your exact title -->
+        Research Fellow &middot;
+        <a href="https://www.dias.ie/stp/">School of Theoretical Physics</a>,
+        Dublin Institute for Advanced Studies
+      </p>
+
+      <div class="intro-bio">
+        <p>
+	  I am a theoretical physicist at the Dublin Institute for Advanced Studies (DIAS).
+          My research focuses on the <strong>dynamics of complex quantum systems</strong>,
+	  especially exploring how quantum systems thermalise (or fail to), how quantum systems
+	  can be used as sensors for enhanced precision measurement, and exploring many-body
+	  physics on quantum circuits.
+	  <!--
+          I am a theoretical physicist at the Dublin Institute for Advanced Studies (DIAS).
+          My research focuses on quantum many-body physics, especially exploring how quantum systems
+          thermalise (or fail to), how quantum entanglement can enhance precision measurement,
+          and many-body physics on quantum circuits.
+	  -->
+	  <!--
+	  I am a theoretical physicist at the Dublin Institute for Advanced Studies (DIAS).
+          My research focuses on <strong>complex quantum systems</strong>, and on how 
+	  they can be exploited for <strong>quantum-enhanced technologies</strong>.
+	  -->
+        </p>
+	<!-- 
+        <p>
+          Add 1–2 sentences about your background, scientific values, or vision. 
+          [Add a sentence or two about your scientific background or what drives your research.]
+        </p>
+	-->
+      </div>
+
+      <div class="intro-links">
+        <p><strong>Email:</strong> <a href="mailto:dooleysh@stp.dias.ie">dooleysh@stp.dias.ie</a></p>
+        <p><strong>Address:</strong> School of Theoretical Physics, DIAS, 10 Burlington Road, Dublin 4, Ireland</p>
+        <p style="margin-top:0.5rem;">
+          <a href="https://arxiv.org/search/?query=%22Shane+Dooley%22&searchtype=all">arXiv</a>
+          &ensp;&middot;&ensp;
+          <!-- Replace [...] with your Google Scholar profile ID -->
+          <a href="https://scholar.google.com/citations?user=E7OD5dkAAAAJ&hl=en&oi=ao">Google Scholar</a>
+          &ensp;&middot;&ensp;
+          <!-- Replace with your GitHub username if applicable -->
+          <a href="https://github.com/dooleysh">GitHub</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Research themes -->
+  <section class="home-sec">
+    <p class="lbl">Research</p>
+    <div class="theme-cards">
+      <div class="theme-card">
+        <a href="research.html#scars">Weak Ergodicity Breaking</a>
+        <p>Quantum many-body scars are special many-body states that resist thermalization and can sustain persistent quantum oscillations.</p>
+      </div>
+      <div class="theme-card">
+        <a href="research.html#metrology">Quantum Sensing &amp; Metrology</a>
+        <p>Using quantum entanglement and many-body effects to push the limits of precision measurement.</p>
+      </div>
+      <div class="theme-card">
+        <a href="research.html#circuits">Many-Body Physics on Quantum Circuits</a>
+        <p>Quantum chaos, information transfer, and anomalous transport in quantum circuits.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hiring -->
+  <section class="home-sec">
+    <p class="lbl">Open Positions</p>
+    <div class="hiring-note">
+      Currently offering <strong>paid 3-month internship positions</strong> for motivated students.
+      <a href="join.html">Find out more &rarr;</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Shane Dooley &bull; Dublin Institute for Advanced Studies &bull; Dublin, Ireland</p>
+</footer>
+
+<script>
+  var burger = document.getElementById('nav-burger');
+  var menu   = document.getElementById('nav-menu');
+  burger.addEventListener('click', function () {
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

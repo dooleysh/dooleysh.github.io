@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open positions in Shane Dooley's research group at the Dublin Institute for Advanced Studies.">
+  <title>Join Our Group — Shane Dooley</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-wrap">
+    <a href="index.html" class="nav-logo">&#9001; Shane Dooley &#9002;</a>
+    <button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="group.html">Group</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="join.html" class="active">Join Our Group</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <h1 class="pg-title">Join Our Group</h1>
+
+  <div class="join-intro">
+    <p>
+      We are a small research group working on the <strong>dynamics of complex quantum systems</strong>
+      at the <a href="https://www.dias.ie/stp/">School of Theoretical Physics</a>
+      of the Dublin Institute for Advanced Studies (DIAS). DIAS is a publicly funded
+      independent research institute in the heart of Dublin, with a long tradition of
+      fundamental research in theoretical physics going back to Erwin Schrödinger.
+    </p>
+    <p>
+      We are always interested in hearing from students and researchers who are
+      curious about <a href="publications.html">our work</a>, or about quantum physics
+      in general. Whether you are just starting out or already have research experience,
+      feel free to get in touch.
+    </p>
+    <p>
+      <!-- Add a sentence about your mentorship approach or lab values, e.g.:
+      "We value open and honest scientific exchange, careful thinking over speed,
+      and supporting each group member to develop their own scientific identity." -->
+      <!-- [Add a brief statement about your mentorship philosophy and the values of your group.] -->
+    </p>
+  </div>
+
+  <!-- ---- Open positions ---- -->
+  <p class="lbl" style="margin-top:1rem;">Open positions</p>
+
+  <div class="position-block">
+    <h3>Research Internship</h3>
+    <span class="pos-badge">3 months &middot; Paid</span>
+
+    <p>
+      We offer short-term paid research internships for students who would like to get
+      hands-on experience in theoretical quantum physics research. Internships run for
+      approximately three months and can be arranged flexibly around academic calendars.
+    </p>
+
+    <p><strong>What you will do:</strong></p>
+    <ul>
+      <li>Work on an active research problem in quantum many-body physics, quantum sensing, or quantum circuits — in close collaboration with the group.</li>
+      <li>Read and discuss recent research papers in the field.</li>
+      <li>Develop and run numerical simulations (e.g. in Python), and/or work through analytical calculations.</li>
+      <li>Present your progress and results to the group.</li>
+    </ul>
+
+    <p><strong>Who should apply:</strong></p>
+    <ul>
+      <li>Students in their final or penultimate year of an undergraduate degree, or enrolled in a master's programme, in physics, mathematics, or a related field.</li>
+      <li>Some prior exposure to quantum mechanics is expected; experience with scientific computing is an advantage but not required.</li>
+      <li>
+        <!-- Adjust if you welcome international applicants -->
+        Applications from students at Irish and international institutions are welcome.
+      </li>
+    </ul>
+
+    <p>
+      <strong>Location:</strong> Dublin Institute for Advanced Studies, 10 Burlington Road, Dublin 4, Ireland.
+      <!-- Adjust if remote/hybrid options are available -->
+      Internships are expected to be carried out in person at DIAS.
+    </p>
+
+    <p>
+      <strong>Stipend:</strong> Internships are paid.
+      <!-- Add specific stipend details if you wish: e.g. "at the standard DIAS internship rate of €X/month" -->
+    </p>
+  </div>
+
+  <!-- ---- How to apply ---- -->
+  <div class="apply-box">
+    <h3>How to apply</h3>
+    <p>
+      To apply, please send an email to
+      <a href="mailto:dooleysh@stp.dias.ie">dooleysh@stp.dias.ie</a>
+      with the subject line <em>"Internship application"</em> and include:
+    </p>
+    <ul>
+      <li>A brief statement (half a page or so) describing your background and why you are interested in joining the group.</li>
+      <li>Your CV, including your academic record and any relevant experience.</li>
+      <!-- <li>A transcript of your grades (an unofficial copy is fine at this stage).</li> -->
+      <li>Your preferred start date and availability.</li>
+    </ul>
+    <p style="margin-top:0.5rem;">
+      There is no fixed deadline — applications are reviewed on a rolling basis.
+      <!-- Adjust if there are specific deadlines -->
+    </p>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <p>Shane Dooley &bull; Dublin Institute for Advanced Studies &bull; Dublin, Ireland</p>
+</footer>
+
+<script>
+  var burger = document.getElementById('nav-burger');
+  var menu   = document.getElementById('nav-menu');
+  burger.addEventListener('click', function () {
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>

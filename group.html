@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Members of Shane Dooley's research group at the Dublin Institute for Advanced Studies.">
+  <title>Group — Shane Dooley</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-wrap">
+    <a href="index.html" class="nav-logo">&#9001; Shane Dooley &#9002;</a>
+    <button class="nav-burger" id="nav-burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="group.html" class="active">Group</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="join.html">Join Our Group</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <h1 class="pg-title">Group</h1>
+
+  <!-- ---- Principal Investigator ---- -->
+  <div class="pi-card">
+    <!-- Replace div with: <div class="pi-photo"><img src="photo.jpg" alt="Shane Dooley"></div> -->
+    <div class="pi-photo"><img src="images/shane.png" alt="Shane Dooley"></div>
+    <div class="pi-info">
+      <h2>Shane Dooley</h2>
+      <p class="pi-role">Principal Investigator &mdash; Research Fellow, School of Theoretical Physics, DIAS</p>
+      <p>
+        I work on the theory of complex quantum systems, with a focus on quantum many-body scars,
+        quantum sensing and metrology, and quantum circuits. Before joining DIAS, I held
+        positions at Trinity College Dublin (TCD) and the National Institute for Informatics (NII) in Tokyo.  <!-- [previous institutions] -->
+        <!-- Add a sentence about your broader scientific values or mentorship approach. -->
+      </p>
+      <p>
+        <a href="mailto:dooleysh@stp.dias.ie">dooleysh@stp.dias.ie</a>
+        &ensp;&middot;&ensp;
+        <a href="https://arxiv.org/search/?query=%22Shane+Dooley%22&searchtype=all">arXiv</a>
+        &ensp;&middot;&ensp;
+        <a href="https://scholar.google.com/citations?user=E7OD5dkAAAAJ&hl=en&oi=ao">Google Scholar</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- ---- Current members ---- -->
+  <div class="people-section">
+    <p class="lbl">Current members</p>
+    <div class="people-grid">
+
+      <!-- ---- Replace each card below with real member info ---- -->
+
+      <div class="person-card">
+        <div class="person-photo-wrap" aria-label="Photo placeholder">
+          <span class="ph"><img src="images/shivansh.jpeg" alt="Shivansh Singh"></span>
+        </div>
+        <h3>Shivansh Singh</h3>
+        <p class="p-role">PhD Student (DIAS/TCD)</p>
+        <p class="p-topic">
+	  I am currently working on information transport in quantum circuits,
+	  with a focus on the conditions for <i>lossless</i> transfer of information.
+	</p>
+      </div>
+
+      <!--
+      <div class="person-card">
+        <div class="person-photo-wrap" aria-label="Photo placeholder">
+          <span class="ph">Photo</span>
+        </div>
+        <h3>[Name]</h3>
+        <p class="p-role">PhD Student</p>
+        <p class="p-topic">[Short description of research project.]</p>
+      </div>
+      -->
+
+      <!--
+      <div class="person-card">
+        <div class="person-photo-wrap" aria-label="Photo placeholder">
+          <span class="ph">Photo</span>
+        </div>
+        <h3>[Name]</h3>
+        <p class="p-role">Intern</p>
+        <p class="p-topic">[Short description of research project.]</p>
+      </div>
+      -->
+
+    </div>
+  </div>
+
+  <!-- ---- Former members ---- -->
+  <div class="people-section">
+    <p class="lbl">Former members</p>
+    <table class="alumni-table">
+      <tr>
+        <td>Sara Taha</td>
+        <td>Intern</td>
+        <td>2026 <!-- &mdash; [Current position if known] --></td>
+      </tr>
+      <tr>
+        <td>Connor Seckerson</td>
+        <td>Intern</td>
+        <td>2025</td>
+      </tr>
+      <tr>
+        <td>Luke Johnston</td>
+        <td>Intern</td>
+        <td>2024</td>
+      </tr>
+      <tr>
+        <td>Patrick Gormley</td>
+        <td>Intern</td>
+        <td>2024</td>
+      </tr>
+      <tr>
+        <td>Beth Campbell</td>
+        <td>Intern</td>
+        <td>2024</td>
+      </tr>
+      <!--
+      <tr>
+        <td>[Name]</td>
+        <td>[Role]</td>
+        <td>[Years] &mdash; [Current position if known]</td>
+      </tr>
+      -->
+    </table>
+  </div>
+
+   <!-- Hiring -->
+  <section class="home-sec">
+    <p class="lbl">Open Positions</p>
+    <div class="hiring-note">
+      Currently offering <strong>paid 3-month internship positions</strong> for motivated students.
+      <a href="join.html">Find out more &rarr;</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Shane Dooley &bull; Dublin Institute for Advanced Studies &bull; Dublin, Ireland</p>
+</footer>
+
+<script>
+  var burger = document.getElementById('nav-burger');
+  var menu   = document.getElementById('nav-menu');
+  burger.addEventListener('click', function () {
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+</script>
+
+</body>
+</html>
